@@ -1,0 +1,236 @@
+2026-03-26 16:39:46,713 - WARNING - 未安装 imbalanced-learn，SMOTE 过采样已禁用。如需开启请执行：pip install imbalanced-learn
+2026-03-26 16:42:18,180 - INFO - 检测到 Jupyter 环境，使用默认 Config 配置（如需修改请直接实例化 Config 类并传入 main()）
+2026-03-26 16:42:18,181 - INFO - 最终配置: {'train_csv': 'train.csv', 'test_csv': 'test.csv', 'output_csv': 'submission.csv', 'id_col': 'id', 'target_col': 'Churn', 'template_submission_csv': 'sample_submission.csv', 'learning_rate': 0.001, 'batch_size': 1024, 'epochs': 50, 'weight_decay': 0.01, 'hidden_dims': (256, 128, 64), 'dropout': 0.3, 'use_batchnorm': True, 'max_grad_norm': 1.0, 'k_folds': 5, 'val_split_ratio': 0.2, 'early_stopping_patience': 8, 'early_stopping_min_delta': 0.0001, 'lr_scheduler_patience': 3, 'lr_scheduler_factor': 0.5, 'variance_threshold': 0.01, 'force_numeric_cols': ('SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'), 'use_focal_loss': True, 'focal_alpha': 0.25, 'focal_gamma': 2.0, 'use_smote': True, 'seed': 42, 'model_save_dir': './models', 'preprocessor_save_dir': './preprocessors', 'batch_size_infer': 4096}
+2026-03-26 16:42:18,199 - INFO - 使用设备: mps
+2026-03-26 16:42:18,199 - INFO - 开始读取数据
+2026-03-26 16:42:19,048 - INFO - 自动识别特征：数值型[['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges']]，类别型[['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod']]
+2026-03-26 16:42:19,090 - INFO - 已用业务逻辑填充 TotalCharges 缺失值，共0条
+2026-03-26 16:42:19,123 - INFO - 已用业务逻辑填充 TotalCharges 缺失值，共0条
+2026-03-26 16:42:19,265 - INFO - 
+==================== 第1折训练开始 ====================
+2026-03-26 16:42:28,999 - INFO - SMOTE过采样完成：训练集样本数736602，正样本占比50.00%
+2026-03-26 16:42:29,060 - INFO - 使用Focal Loss，正样本权重：1.0000
+2026-03-26 16:46:36,803 - INFO - 检测到 Jupyter 环境，使用默认 Config 配置（如需修改请直接实例化 Config 类并传入 main()）
+2026-03-26 16:46:36,804 - INFO - 最终配置: {'train_csv': 'train.csv', 'test_csv': 'test.csv', 'output_csv': 'submission.csv', 'id_col': 'id', 'target_col': 'Churn', 'template_submission_csv': 'sample_submission.csv', 'learning_rate': 0.001, 'batch_size': 1024, 'epochs': 50, 'weight_decay': 0.01, 'hidden_dims': (256, 128, 64), 'dropout': 0.3, 'use_batchnorm': True, 'max_grad_norm': 1.0, 'k_folds': 5, 'val_split_ratio': 0.2, 'early_stopping_patience': 8, 'early_stopping_min_delta': 0.0001, 'lr_scheduler_patience': 3, 'lr_scheduler_factor': 0.5, 'variance_threshold': 0.01, 'force_numeric_cols': ('SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'), 'use_focal_loss': True, 'focal_alpha': 0.25, 'focal_gamma': 2.0, 'use_smote': True, 'seed': 42, 'model_save_dir': './models', 'preprocessor_save_dir': './preprocessors', 'batch_size_infer': 4096}
+2026-03-26 16:46:36,808 - INFO - 使用设备: mps
+2026-03-26 16:46:36,808 - INFO - 开始读取数据
+2026-03-26 16:46:37,691 - INFO - 自动识别特征：数值型[['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges']]，类别型[['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod']]
+2026-03-26 16:46:37,733 - INFO - 已用业务逻辑填充 TotalCharges 缺失值，共0条
+2026-03-26 16:46:37,768 - INFO - 已用业务逻辑填充 TotalCharges 缺失值，共0条
+2026-03-26 16:46:37,914 - INFO - 
+==================== 第1折训练开始 ====================
+2026-03-26 16:46:47,693 - INFO - SMOTE过采样完成：训练集样本数736602，正样本占比50.00%
+2026-03-26 16:46:47,717 - INFO - 使用Focal Loss，正样本权重：1.0000
+2026-03-26 16:46:59,070 - INFO - Fold-1 Epoch-01 | train_loss=0.04311 | val_loss=0.03947
+val_auc=0.91003 | val_acc=0.85554 | val_f1=0.66633 | val_recall=0.64047
+2026-03-26 16:47:09,109 - INFO - Fold-1 Epoch-02 | train_loss=0.04186 | val_loss=0.03841
+val_auc=0.91082 | val_acc=0.85562 | val_f1=0.66208 | val_recall=0.62807
+2026-03-26 16:47:19,131 - INFO - Fold-1 Epoch-03 | train_loss=0.04156 | val_loss=0.03913
+val_auc=0.91069 | val_acc=0.85510 | val_f1=0.65653 | val_recall=0.61495
+2026-03-26 16:47:29,154 - INFO - Fold-1 Epoch-04 | train_loss=0.04142 | val_loss=0.03872
+val_auc=0.91116 | val_acc=0.85575 | val_f1=0.65569 | val_recall=0.60991
+2026-03-26 16:47:39,154 - INFO - Fold-1 Epoch-05 | train_loss=0.04131 | val_loss=0.03967
+val_auc=0.91118 | val_acc=0.85588 | val_f1=0.66356 | val_recall=0.63110
+2026-03-26 16:47:49,176 - INFO - Fold-1 Epoch-06 | train_loss=0.04121 | val_loss=0.03802
+val_auc=0.91116 | val_acc=0.85529 | val_f1=0.65586 | val_recall=0.61230
+2026-03-26 16:47:59,199 - INFO - Fold-1 Epoch-07 | train_loss=0.04112 | val_loss=0.03824
+val_auc=0.91143 | val_acc=0.85623 | val_f1=0.65880 | val_recall=0.61630
+2026-03-26 16:48:09,289 - INFO - Fold-1 Epoch-08 | train_loss=0.04106 | val_loss=0.03860
+val_auc=0.91125 | val_acc=0.85566 | val_f1=0.65250 | val_recall=0.60173
+2026-03-26 16:48:19,244 - INFO - Fold-1 Epoch-09 | train_loss=0.04098 | val_loss=0.03728
+val_auc=0.91079 | val_acc=0.85352 | val_f1=0.62416 | val_recall=0.54011
+2026-03-26 16:48:29,279 - INFO - Fold-1 Epoch-10 | train_loss=0.04089 | val_loss=0.03849
+val_auc=0.91112 | val_acc=0.85571 | val_f1=0.65624 | val_recall=0.61155
+2026-03-26 16:48:39,303 - INFO - Fold-1 Epoch-11 | train_loss=0.04083 | val_loss=0.03787
+val_auc=0.91129 | val_acc=0.85565 | val_f1=0.64408 | val_recall=0.57994
+2026-03-26 16:48:49,284 - INFO - Fold-1 Epoch-12 | train_loss=0.04063 | val_loss=0.03841
+val_auc=0.91128 | val_acc=0.85558 | val_f1=0.64078 | val_recall=0.57198
+2026-03-26 16:48:59,289 - INFO - Fold-1 Epoch-13 | train_loss=0.04056 | val_loss=0.03742
+val_auc=0.91086 | val_acc=0.85281 | val_f1=0.61602 | val_recall=0.52427
+2026-03-26 16:49:09,266 - INFO - Fold-1 Epoch-14 | train_loss=0.04052 | val_loss=0.03814
+val_auc=0.91124 | val_acc=0.85534 | val_f1=0.63978 | val_recall=0.57041
+2026-03-26 16:49:19,261 - INFO - Fold-1 Epoch-15 | train_loss=0.04046 | val_loss=0.03890
+val_auc=0.91114 | val_acc=0.85580 | val_f1=0.65532 | val_recall=0.60868
+2026-03-26 16:49:19,261 - INFO - 第1折早停触发，最佳epoch=7，最佳val_auc=0.911434
+2026-03-26 16:49:19,285 - INFO - 
+==================== 第2折训练开始 ====================
+2026-03-26 16:49:28,920 - INFO - SMOTE过采样完成：训练集样本数736602，正样本占比50.00%
+2026-03-26 16:49:28,943 - INFO - 使用Focal Loss，正样本权重：1.0000
+2026-03-26 16:49:38,957 - INFO - Fold-2 Epoch-01 | train_loss=0.04368 | val_loss=0.03886
+val_auc=0.91113 | val_acc=0.85655 | val_f1=0.66003 | val_recall=0.61835
+2026-03-26 16:49:48,938 - INFO - Fold-2 Epoch-02 | train_loss=0.04188 | val_loss=0.03904
+val_auc=0.91189 | val_acc=0.85680 | val_f1=0.65364 | val_recall=0.60001
+2026-03-26 16:49:58,939 - INFO - Fold-2 Epoch-03 | train_loss=0.04163 | val_loss=0.03886
+val_auc=0.91212 | val_acc=0.85740 | val_f1=0.67335 | val_recall=0.65265
+2026-03-26 16:50:08,841 - INFO - Fold-2 Epoch-04 | train_loss=0.04148 | val_loss=0.03765
+val_auc=0.91219 | val_acc=0.85699 | val_f1=0.64981 | val_recall=0.58917
+2026-03-26 16:50:18,838 - INFO - Fold-2 Epoch-05 | train_loss=0.04138 | val_loss=0.03738
+val_auc=0.91205 | val_acc=0.85694 | val_f1=0.65363 | val_recall=0.59937
+2026-03-26 16:50:28,803 - INFO - Fold-2 Epoch-06 | train_loss=0.04128 | val_loss=0.03752
+val_auc=0.91245 | val_acc=0.85687 | val_f1=0.64769 | val_recall=0.58424
+2026-03-26 16:50:38,791 - INFO - Fold-2 Epoch-07 | train_loss=0.04121 | val_loss=0.03748
+val_auc=0.91213 | val_acc=0.85632 | val_f1=0.64127 | val_recall=0.57026
+2026-03-26 16:50:48,772 - INFO - Fold-2 Epoch-08 | train_loss=0.04115 | val_loss=0.03780
+val_auc=0.91233 | val_acc=0.85672 | val_f1=0.64597 | val_recall=0.58043
+2026-03-26 16:50:58,775 - INFO - Fold-2 Epoch-09 | train_loss=0.04104 | val_loss=0.03776
+val_auc=0.91241 | val_acc=0.85719 | val_f1=0.65038 | val_recall=0.58981
+2026-03-26 16:51:08,768 - INFO - Fold-2 Epoch-10 | train_loss=0.04099 | val_loss=0.03849
+val_auc=0.91253 | val_acc=0.85769 | val_f1=0.65476 | val_recall=0.59922
+2026-03-26 16:51:18,840 - INFO - Fold-2 Epoch-11 | train_loss=0.04078 | val_loss=0.03711
+val_auc=0.91271 | val_acc=0.85470 | val_f1=0.61805 | val_recall=0.52199
+2026-03-26 16:51:28,752 - INFO - Fold-2 Epoch-12 | train_loss=0.04070 | val_loss=0.03764
+val_auc=0.91282 | val_acc=0.85536 | val_f1=0.62590 | val_recall=0.53727
+2026-03-26 16:51:38,771 - INFO - Fold-2 Epoch-13 | train_loss=0.04065 | val_loss=0.03772
+val_auc=0.91271 | val_acc=0.85616 | val_f1=0.63299 | val_recall=0.55080
+2026-03-26 16:51:48,229 - INFO - Fold-2 Epoch-14 | train_loss=0.04060 | val_loss=0.03802
+val_auc=0.91264 | val_acc=0.85579 | val_f1=0.63114 | val_recall=0.54785
+2026-03-26 16:51:57,744 - INFO - Fold-2 Epoch-15 | train_loss=0.04053 | val_loss=0.03783
+val_auc=0.91263 | val_acc=0.85508 | val_f1=0.62338 | val_recall=0.53256
+2026-03-26 16:52:07,687 - INFO - Fold-2 Epoch-16 | train_loss=0.04047 | val_loss=0.03712
+val_auc=0.91276 | val_acc=0.85365 | val_f1=0.61153 | val_recall=0.51149
+2026-03-26 16:52:17,249 - INFO - Fold-2 Epoch-17 | train_loss=0.04034 | val_loss=0.03780
+val_auc=0.91248 | val_acc=0.85452 | val_f1=0.61780 | val_recall=0.52210
+2026-03-26 16:52:27,051 - INFO - Fold-2 Epoch-18 | train_loss=0.04029 | val_loss=0.03770
+val_auc=0.91255 | val_acc=0.85580 | val_f1=0.63273 | val_recall=0.55155
+2026-03-26 16:52:36,999 - INFO - Fold-2 Epoch-19 | train_loss=0.04024 | val_loss=0.03821
+val_auc=0.91244 | val_acc=0.85366 | val_f1=0.61180 | val_recall=0.51205
+2026-03-26 16:52:46,643 - INFO - Fold-2 Epoch-20 | train_loss=0.04022 | val_loss=0.03773
+val_auc=0.91237 | val_acc=0.85250 | val_f1=0.60350 | val_recall=0.49845
+2026-03-26 16:52:46,643 - INFO - 第2折早停触发，最佳epoch=12，最佳val_auc=0.912821
+2026-03-26 16:52:46,664 - INFO - 
+==================== 第3折训练开始 ====================
+2026-03-26 16:52:56,703 - INFO - SMOTE过采样完成：训练集样本数736604，正样本占比50.00%
+2026-03-26 16:52:56,721 - INFO - 使用Focal Loss，正样本权重：1.0000
+2026-03-26 16:53:06,724 - INFO - Fold-3 Epoch-01 | train_loss=0.04360 | val_loss=0.03860
+val_auc=0.91040 | val_acc=0.85586 | val_f1=0.65737 | val_recall=0.61396
+2026-03-26 16:53:16,131 - INFO - Fold-3 Epoch-02 | train_loss=0.04190 | val_loss=0.03806
+val_auc=0.91076 | val_acc=0.85582 | val_f1=0.64684 | val_recall=0.58627
+2026-03-26 16:53:25,673 - INFO - Fold-3 Epoch-03 | train_loss=0.04165 | val_loss=0.03733
+val_auc=0.91066 | val_acc=0.85273 | val_f1=0.62261 | val_recall=0.53942
+2026-03-26 16:53:35,412 - INFO - Fold-3 Epoch-04 | train_loss=0.04150 | val_loss=0.03833
+val_auc=0.91113 | val_acc=0.85623 | val_f1=0.66220 | val_recall=0.62573
+2026-03-26 16:53:45,328 - INFO - Fold-3 Epoch-05 | train_loss=0.04136 | val_loss=0.03702
+val_auc=0.91129 | val_acc=0.85478 | val_f1=0.62878 | val_recall=0.54611
+2026-03-26 16:53:55,148 - INFO - Fold-3 Epoch-06 | train_loss=0.04127 | val_loss=0.03791
+val_auc=0.91125 | val_acc=0.85618 | val_f1=0.64875 | val_recall=0.58975
+2026-03-26 16:54:04,902 - INFO - Fold-3 Epoch-07 | train_loss=0.04117 | val_loss=0.03753
+val_auc=0.91069 | val_acc=0.85445 | val_f1=0.63224 | val_recall=0.55552
+2026-03-26 16:54:14,500 - INFO - Fold-3 Epoch-08 | train_loss=0.04110 | val_loss=0.03660
+val_auc=0.91087 | val_acc=0.85358 | val_f1=0.62112 | val_recall=0.53292
+2026-03-26 16:54:24,166 - INFO - Fold-3 Epoch-09 | train_loss=0.04106 | val_loss=0.03728
+val_auc=0.91115 | val_acc=0.85242 | val_f1=0.61072 | val_recall=0.51401
+2026-03-26 16:54:34,087 - INFO - Fold-3 Epoch-10 | train_loss=0.04085 | val_loss=0.03720
+val_auc=0.91132 | val_acc=0.85490 | val_f1=0.63034 | val_recall=0.54928
+2026-03-26 16:54:43,723 - INFO - Fold-3 Epoch-11 | train_loss=0.04075 | val_loss=0.03746
+val_auc=0.91117 | val_acc=0.85578 | val_f1=0.63652 | val_recall=0.56072
+2026-03-26 16:54:53,457 - INFO - Fold-3 Epoch-12 | train_loss=0.04071 | val_loss=0.03762
+val_auc=0.91084 | val_acc=0.85602 | val_f1=0.64888 | val_recall=0.59076
+2026-03-26 16:55:02,991 - INFO - Fold-3 Epoch-13 | train_loss=0.04066 | val_loss=0.03763
+val_auc=0.91089 | val_acc=0.85444 | val_f1=0.62813 | val_recall=0.54585
+2026-03-26 16:55:02,991 - INFO - 第3折早停触发，最佳epoch=5，最佳val_auc=0.911289
+2026-03-26 16:55:03,012 - INFO - 
+==================== 第4折训练开始 ====================
+2026-03-26 16:55:12,919 - INFO - SMOTE过采样完成：训练集样本数736604，正样本占比50.00%
+2026-03-26 16:55:12,943 - INFO - 使用Focal Loss，正样本权重：1.0000
+2026-03-26 16:55:22,480 - INFO - Fold-4 Epoch-01 | train_loss=0.04305 | val_loss=0.04041
+val_auc=0.91170 | val_acc=0.85745 | val_f1=0.66198 | val_recall=0.61979
+2026-03-26 16:55:32,082 - INFO - Fold-4 Epoch-02 | train_loss=0.04186 | val_loss=0.03799
+val_auc=0.91213 | val_acc=0.85724 | val_f1=0.65126 | val_recall=0.59188
+2026-03-26 16:55:41,920 - INFO - Fold-4 Epoch-03 | train_loss=0.04162 | val_loss=0.03804
+val_auc=0.91246 | val_acc=0.85729 | val_f1=0.64911 | val_recall=0.58612
+2026-03-26 16:55:51,634 - INFO - Fold-4 Epoch-04 | train_loss=0.04152 | val_loss=0.03777
+val_auc=0.91249 | val_acc=0.85768 | val_f1=0.65841 | val_recall=0.60903
+2026-03-26 16:56:01,489 - INFO - Fold-4 Epoch-05 | train_loss=0.04136 | val_loss=0.03725
+val_auc=0.91251 | val_acc=0.85525 | val_f1=0.62827 | val_recall=0.54315
+2026-03-26 16:56:11,371 - INFO - Fold-4 Epoch-06 | train_loss=0.04126 | val_loss=0.03776
+val_auc=0.91253 | val_acc=0.85740 | val_f1=0.64747 | val_recall=0.58145
+2026-03-26 16:56:20,792 - INFO - Fold-4 Epoch-07 | train_loss=0.04118 | val_loss=0.03630
+val_auc=0.91234 | val_acc=0.85376 | val_f1=0.61552 | val_recall=0.51977
+2026-03-26 16:56:30,441 - INFO - Fold-4 Epoch-08 | train_loss=0.04097 | val_loss=0.03700
+val_auc=0.91267 | val_acc=0.85496 | val_f1=0.62388 | val_recall=0.53411
+2026-03-26 16:56:40,190 - INFO - Fold-4 Epoch-09 | train_loss=0.04090 | val_loss=0.03726
+val_auc=0.91284 | val_acc=0.85477 | val_f1=0.62144 | val_recall=0.52929
+2026-03-26 16:56:49,626 - INFO - Fold-4 Epoch-10 | train_loss=0.04084 | val_loss=0.03749
+val_auc=0.91283 | val_acc=0.85559 | val_f1=0.62803 | val_recall=0.54132
+2026-03-26 16:56:59,196 - INFO - Fold-4 Epoch-11 | train_loss=0.04079 | val_loss=0.03689
+val_auc=0.91291 | val_acc=0.85624 | val_f1=0.63508 | val_recall=0.55545
+2026-03-26 16:57:08,956 - INFO - Fold-4 Epoch-12 | train_loss=0.04073 | val_loss=0.03707
+val_auc=0.91269 | val_acc=0.85093 | val_f1=0.59604 | val_recall=0.48831
+2026-03-26 16:57:18,606 - INFO - Fold-4 Epoch-13 | train_loss=0.04069 | val_loss=0.03707
+val_auc=0.91274 | val_acc=0.85374 | val_f1=0.61481 | val_recall=0.51827
+2026-03-26 16:57:28,393 - INFO - Fold-4 Epoch-14 | train_loss=0.04054 | val_loss=0.03692
+val_auc=0.91254 | val_acc=0.85264 | val_f1=0.60587 | val_recall=0.50291
+2026-03-26 16:57:37,966 - INFO - Fold-4 Epoch-15 | train_loss=0.04049 | val_loss=0.03678
+val_auc=0.91217 | val_acc=0.84589 | val_f1=0.56039 | val_recall=0.43615
+2026-03-26 16:57:47,326 - INFO - Fold-4 Epoch-16 | train_loss=0.04047 | val_loss=0.03733
+val_auc=0.91229 | val_acc=0.84818 | val_f1=0.57570 | val_recall=0.45733
+2026-03-26 16:57:57,065 - INFO - Fold-4 Epoch-17 | train_loss=0.04044 | val_loss=0.03718
+val_auc=0.91222 | val_acc=0.84698 | val_f1=0.56767 | val_recall=0.44608
+2026-03-26 16:57:57,065 - INFO - 第4折早停触发，最佳epoch=9，最佳val_auc=0.912838
+2026-03-26 16:57:57,085 - INFO - 
+==================== 第5折训练开始 ====================
+2026-03-26 16:58:06,755 - INFO - SMOTE过采样完成：训练集样本数736604，正样本占比50.00%
+2026-03-26 16:58:06,773 - INFO - 使用Focal Loss，正样本权重：1.0000
+2026-03-26 16:58:16,318 - INFO - Fold-5 Epoch-01 | train_loss=0.04451 | val_loss=0.03848
+val_auc=0.90825 | val_acc=0.85457 | val_f1=0.66077 | val_recall=0.62893
+2026-03-26 16:58:26,131 - INFO - Fold-5 Epoch-02 | train_loss=0.04182 | val_loss=0.03842
+val_auc=0.90885 | val_acc=0.85423 | val_f1=0.64046 | val_recall=0.57650
+2026-03-26 16:58:35,993 - INFO - Fold-5 Epoch-03 | train_loss=0.04151 | val_loss=0.03770
+val_auc=0.90932 | val_acc=0.85366 | val_f1=0.63077 | val_recall=0.55506
+2026-03-26 16:58:45,678 - INFO - Fold-5 Epoch-04 | train_loss=0.04137 | val_loss=0.03883
+val_auc=0.90939 | val_acc=0.85552 | val_f1=0.65347 | val_recall=0.60490
+2026-03-26 16:58:55,258 - INFO - Fold-5 Epoch-05 | train_loss=0.04125 | val_loss=0.03841
+val_auc=0.90947 | val_acc=0.85553 | val_f1=0.64864 | val_recall=0.59216
+2026-03-26 16:59:05,116 - INFO - Fold-5 Epoch-06 | train_loss=0.04121 | val_loss=0.03745
+val_auc=0.90958 | val_acc=0.85380 | val_f1=0.62400 | val_recall=0.53869
+2026-03-26 16:59:14,443 - INFO - Fold-5 Epoch-07 | train_loss=0.04111 | val_loss=0.03760
+val_auc=0.90952 | val_acc=0.85370 | val_f1=0.62569 | val_recall=0.54295
+2026-03-26 16:59:24,185 - INFO - Fold-5 Epoch-08 | train_loss=0.04102 | val_loss=0.03789
+val_auc=0.90958 | val_acc=0.85212 | val_f1=0.60867 | val_recall=0.51067
+2026-03-26 16:59:34,103 - INFO - Fold-5 Epoch-09 | train_loss=0.04094 | val_loss=0.03795
+val_auc=0.90981 | val_acc=0.85505 | val_f1=0.63397 | val_recall=0.55741
+2026-03-26 16:59:44,207 - INFO - Fold-5 Epoch-10 | train_loss=0.04088 | val_loss=0.03687
+val_auc=0.90998 | val_acc=0.85343 | val_f1=0.61841 | val_recall=0.52737
+2026-03-26 16:59:54,423 - INFO - Fold-5 Epoch-11 | train_loss=0.04077 | val_loss=0.03691
+val_auc=0.90982 | val_acc=0.84999 | val_f1=0.59369 | val_recall=0.48664
+2026-03-26 17:00:04,410 - INFO - Fold-5 Epoch-12 | train_loss=0.04074 | val_loss=0.03754
+val_auc=0.90966 | val_acc=0.84337 | val_f1=0.54969 | val_recall=0.42450
+2026-03-26 17:00:14,398 - INFO - Fold-5 Epoch-13 | train_loss=0.04067 | val_loss=0.03732
+val_auc=0.90980 | val_acc=0.84866 | val_f1=0.58446 | val_recall=0.47259
+2026-03-26 17:00:23,971 - INFO - Fold-5 Epoch-14 | train_loss=0.04059 | val_loss=0.03657
+val_auc=0.91006 | val_acc=0.84909 | val_f1=0.58789 | val_recall=0.47797
+2026-03-26 17:00:33,843 - INFO - Fold-5 Epoch-15 | train_loss=0.04041 | val_loss=0.03707
+val_auc=0.91023 | val_acc=0.84923 | val_f1=0.58649 | val_recall=0.47476
+2026-03-26 17:00:43,704 - INFO - Fold-5 Epoch-16 | train_loss=0.04031 | val_loss=0.03742
+val_auc=0.91015 | val_acc=0.84932 | val_f1=0.58881 | val_recall=0.47906
+2026-03-26 17:00:53,603 - INFO - Fold-5 Epoch-17 | train_loss=0.04024 | val_loss=0.03793
+val_auc=0.91001 | val_acc=0.85192 | val_f1=0.60781 | val_recall=0.50951
+2026-03-26 17:01:03,615 - INFO - Fold-5 Epoch-18 | train_loss=0.04020 | val_loss=0.03730
+val_auc=0.90988 | val_acc=0.84820 | val_f1=0.58076 | val_recall=0.46688
+2026-03-26 17:01:12,984 - INFO - Fold-5 Epoch-19 | train_loss=0.04013 | val_loss=0.03756
+val_auc=0.91002 | val_acc=0.84936 | val_f1=0.58759 | val_recall=0.47652
+2026-03-26 17:01:23,462 - INFO - Fold-5 Epoch-20 | train_loss=0.04001 | val_loss=0.03736
+val_auc=0.90975 | val_acc=0.85143 | val_f1=0.60357 | val_recall=0.50222
+2026-03-26 17:01:33,842 - INFO - Fold-5 Epoch-21 | train_loss=0.03996 | val_loss=0.03721
+val_auc=0.90973 | val_acc=0.84730 | val_f1=0.57492 | val_recall=0.45851
+2026-03-26 17:01:44,609 - INFO - Fold-5 Epoch-22 | train_loss=0.03990 | val_loss=0.03764
+val_auc=0.90985 | val_acc=0.84741 | val_f1=0.57445 | val_recall=0.45731
+2026-03-26 17:01:55,053 - INFO - Fold-5 Epoch-23 | train_loss=0.03985 | val_loss=0.03724
+val_auc=0.90977 | val_acc=0.84756 | val_f1=0.57576 | val_recall=0.45933
+2026-03-26 17:01:55,053 - INFO - 第5折早停触发，最佳epoch=15，最佳val_auc=0.910230
+2026-03-26 17:01:55,073 - INFO - 
+==================== 训练完成 ====================
+2026-03-26 17:01:55,073 - INFO - 各折最佳AUC: ['0.911434', '0.912821', '0.911289', '0.912838', '0.910230']
+2026-03-26 17:01:55,073 - INFO - 5折平均AUC: 0.911722
+2026-03-26 17:01:55,074 - INFO - 开始集成推理
+2026-03-26 17:01:59,673 - INFO - 提交文件已保存至: submission.csv
+2026-03-26 17:05:26,224 - INFO - 最终配置: {'train_csv': 'train.csv', 'test_csv': 'test.csv', 'output_csv': 'submission_csv2.csv', 'id_col': 'id', 'target_col': 'Churn', 'template_submission_csv': 'sample_submission.csv', 'learning_rate': 0.001, 'batch_size': 1024, 'epochs': 50, 'weight_decay': 0.01, 'hidden_dims': (256, 128, 64), 'dropout': 0.3, 'use_batchnorm': True, 'max_grad_norm': 1.0, 'k_folds': 5, 'val_split_ratio': 0.2, 'early_stopping_patience': 8, 'early_stopping_min_delta': 0.0001, 'lr_scheduler_patience': 3, 'lr_scheduler_factor': 0.5, 'variance_threshold': 0.01, 'force_numeric_cols': ('SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'), 'use_focal_loss': True, 'focal_alpha': 0.25, 'focal_gamma': 2.0, 'use_smote': True, 'seed': 42, 'model_save_dir': './models', 'preprocessor_save_dir': './preprocessors', 'batch_size_infer': 4096}
+2026-03-26 17:05:26,227 - INFO - 使用设备: mps
+2026-03-26 17:05:26,228 - INFO - 开始读取数据
+2026-03-26 17:05:27,081 - INFO - 自动识别特征：数值型[['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges']]，类别型[['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling', 'PaymentMethod']]
+2026-03-26 17:05:27,119 - INFO - 已用业务逻辑填充 TotalCharges 缺失值，共0条
+2026-03-26 17:05:27,151 - INFO - 已用业务逻辑填充 TotalCharges 缺失值，共0条
+2026-03-26 17:05:27,286 - INFO - 
+==================== 第1折训练开始 ====================
+2026-03-26 17:05:36,910 - INFO - SMOTE过采样完成：训练集样本数736602，正样本占比50.00%
+2026-03-26 17:05:36,941 - INFO - 使用Focal Loss，正样本权重：1.0000
